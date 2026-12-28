@@ -1,25 +1,34 @@
 # LumenGlass
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-LumenGlass%20Showcase-2856B9?style=for-the-badge)](https://xhorizon460.github.io/LumenGlass/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0EA5E9?style=for-the-badge)](LICENSE)
+[![Vue 3](https://img.shields.io/badge/Vue-3.5%2B-42B883?style=for-the-badge)](src/lib/)
+[![Pure CSS](https://img.shields.io/badge/CSS-Framework%20Agnostic-6366F1?style=for-the-badge)](css/)
+
+> **在线模板演示站（GitHub Pages）**：[https://xhorizon460.github.io/LumenGlass/](https://xhorizon460.github.io/LumenGlass/)
+>
+> 直达体验：[组件与规范](https://xhorizon460.github.io/LumenGlass/#/components) · [博客模板](https://xhorizon460.github.io/LumenGlass/#/blog) · [论坛模板](https://xhorizon460.github.io/LumenGlass/#/forum) · [工作台模板](https://xhorizon460.github.io/LumenGlass/#/workspace)
+
 一套适合博客、论坛、文档站和工作台的光流液态玻璃（Liquid Glass）界面系统。五点环境光、三层玻璃材质和深色 Titanium 焦点卡共享同一组 `--lg-*`（LumenGlass）设计变量。主题有 `light` / `dark`，玻璃清晰度有 `ultra` / `crystal`，两者可以独立切换。
 
 - **Pure CSS + Tailwind v3 preset**：通过 `<link>` 或 CSS 导入使用材质、表单和正文样式。适用于 React、Next.js、Astro 和静态 HTML。
 - **Vue 3 + TypeScript**：提供响应式导航、指令面板、弹窗、Bento 布局、表单和消息反馈。可用时由 `@thegw/liquidglass-vue` 提供光学效果，受限时保留 CSS 样式、键盘操作与主题切换。
-- **互动示例站**：展示全部基础组件，并提供博客、论坛和工作台三个模板。文章收藏、订阅、发帖、回复和表单都可在本地体验。
+- **互动示例站**：展示全部基础组件，并提供博客、论坛和工作台三个模板。文章收藏、订阅、发帖、回复和表单都可在在线演示站或本地直接体验。
 
-## 快速开始
+## 在线演示与快速开始
 
-在仓库根目录运行；打开终端打印的 Vite 地址。
+直接访问 [LumenGlass 在线演示站](https://xhorizon460.github.io/LumenGlass/)，或在仓库根目录启动本地预览：
 
 ```sh
 pnpm install && pnpm dev
 ```
 
-| 页面 | 地址片段 | 可以体验 |
+| 页面 | 在线直达 | 可以体验 |
 | --- | --- | --- |
-| 组件与规范 | `#/components` | 主题扫掠、清晰度、设备预览、色板和组件交互 |
-| 博客 | `#/blog` | 分类搜索、精选文章、阅读器和订阅表单 |
-| 论坛 | `#/forum` | 话题筛选、排序、投票、发帖和回复 |
-| 工作台 | `#/workspace` | 登录、注册、找回密码界面，指标和活动列表 |
+| 组件与规范 | [`#/components`](https://xhorizon460.github.io/LumenGlass/#/components) | 主题扫掠、清晰度、设备预览、色板和组件交互 |
+| 博客模板 | [`#/blog`](https://xhorizon460.github.io/LumenGlass/#/blog) | 分类搜索、精选文章、阅读器和订阅表单 |
+| 论坛模板 | [`#/forum`](https://xhorizon460.github.io/LumenGlass/#/forum) | 话题筛选、排序、投票、发帖和回复 |
+| 工作台模板 | [`#/workspace`](https://xhorizon460.github.io/LumenGlass/#/workspace) | 登录、注册、找回密码界面，指标和活动列表 |
 
 用 `⌘K` / `Ctrl+K` 查找页面。模板的数据和表单行为是前端演示，接入产品时由宿主应用提供真实认证、持久化和提交逻辑。
 

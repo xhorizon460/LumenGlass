@@ -63,6 +63,7 @@ onScopeDispose(() => window.removeEventListener('hashchange', followHash))
         <div class="lg-row"><LgIcon name="brand" :size="22" /><strong>LumenGlass</strong><small>材质实验室 · 光流玻璃设计系统</small></div>
         <nav class="lg-row" aria-label="模板导航">
           <a href="#/components">组件</a><a href="#/blog">博客</a><a href="#/forum">论坛</a><a href="#/workspace">工作台</a>
+          <a href="https://github.com/xhorizon460/LumenGlass" target="_blank" rel="noopener noreferrer">GitHub</a>
         </nav>
       </div>
     </template>
