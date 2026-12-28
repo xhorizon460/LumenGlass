@@ -1,0 +1,26 @@
+body { margin: 0; }
+#app { min-height: 100dvh; }
+.demo-page { display: grid; gap: var(--lg-gap); min-width: 0; }
+.demo-kicker { display: inline-flex; align-items: center; gap: 7px; width: fit-content; font: 600 11px/1.4 var(--lg-font-mono); text-transform: uppercase; letter-spacing: .11em; color: var(--lg-link); }
+.demo-kicker::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px color-mix(in srgb,currentColor 12%,transparent); }
+.demo-muted { color: var(--lg-secondary); }
+.demo-micro { font-size: 12px; color: var(--lg-muted); }
+.demo-lede { color: var(--lg-secondary); line-height: 1.65; }
+.demo-title { color: var(--lg-text); font-size: var(--lg-hero); line-height: 1.12; letter-spacing: -.025em; font-weight: 730; text-wrap: balance; }
+.demo-footer { border-block-start: 1px solid var(--lg-line-strong); padding: 16px 3px; color: var(--lg-secondary); font-size: 13px; }
+.demo-footer nav { gap: 14px; }
+.demo-footer a { text-decoration: none; padding-block: 3px; }
+.demo-footer a:hover { text-decoration: underline; }
+.demo-kbd { display: inline-block; padding: 2px 6px; border: 1px solid var(--lg-line-strong); border-radius: 6px; background: var(--lg-utility-bg); font: 12px/1.4 var(--lg-font-mono); white-space: nowrap; }
+.demo-section-head { display: flex; justify-content: space-between; align-items: end; gap: 10px; padding: 9px 2px 0; }
+.demo-section-head h2 { font-size: 21px; font-weight: 700; line-height: 1.23; }
+.demo-section-head small { flex: none; }
+.demo-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--lg-gap); min-width: 0; align-items: start; }
+.demo-stack-cells > * { padding: 11px 14px; }
+.demo-stack-cells > * + * { border-block-start: 1px solid var(--lg-line); }
+.demo-text-button { padding: 0; border: 0; background: none; color: var(--lg-link); font: 650 14px/1.4 var(--lg-font); cursor: pointer; text-align: start; }
+.demo-text-button:hover { text-decoration: underline; text-underline-offset: .18em; }
+.demo-stat-chip { display: inline-flex; align-items: center; gap: 4px; color: var(--lg-secondary); font-size: 12.5px; }
+.demo-centered { width: min(100%,780px); margin-inline: auto; }
+[data-viewport="mobile"] .demo-grid { grid-template-columns: minmax(0,1fr); }
+@media (max-width: 767px) { .demo-grid { grid-template-columns: minmax(0,1fr); } }

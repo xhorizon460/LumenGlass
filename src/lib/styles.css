@@ -1,0 +1,3 @@
+@layer components, lg-optics;
+@import '@thegw/liquidglass-vue/style.css' layer(lg-optics);
+@import '../../css/index.css';
